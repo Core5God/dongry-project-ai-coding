@@ -413,13 +413,26 @@ function initMusicPlayer() {
     melodyIdx = 0;
   }
 
-  playBtn.addEventListener('click', () => {
+  function handlePlay() {
     playing = !playing;
     if (playing) startPlaying(); else stopPlaying();
-  });
+  }
+
+  playBtn.addEventListener('click', handlePlay);
+  playBtn.addEventListener('touchend', (e) => { e.preventDefault(); handlePlay(); });
 
   nextBtn.addEventListener('click', (e) => {
     e.stopPropagation();
+    songIdx = (songIdx + 1) % MELODIES.length;
+    melodyIdx = 0;
+    if (playing) {
+      stopPlaying();
+      playing = true;
+      startPlaying();
+    }
+  });
+  nextBtn.addEventListener('touchend', (e) => {
+    e.preventDefault(); e.stopPropagation();
     songIdx = (songIdx + 1) % MELODIES.length;
     melodyIdx = 0;
     if (playing) {
