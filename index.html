@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>哆啦A梦主题网站</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 头部导航 -->
+  <header class="header">
+    <nav class="nav">
+      <div class="logo">🔔 哆啦A梦の世界</div>
+      <ul class="nav-links">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#story">故事</a></li>
+        <li><a href="#characters">角色</a></li>
+        <li><a href="#gadgets-full">道具大全</a></li>
+        <li><a href="#movies">剧场版</a></li>
+
+        <li><a href="#interactive">互动</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="菜单">☰</button>
+    </nav>
+  </header>
+
+  <!-- 主视觉区 — 沉浸式全屏场景 -->
+  <section id="home" class="hero">
+    <!-- 天空背景层 -->
+    <div class="hero-sky">
+      <div class="cloud cloud-1"></div>
+      <div class="cloud cloud-2"></div>
+      <div class="cloud cloud-3"></div>
+      <div class="cloud cloud-4"></div>
+      <div class="cloud cloud-5"></div>
+      <div class="cloud cloud-6"></div>
+      <div class="cloud cloud-7"></div>
+      <div class="cloud cloud-6"></div>
+      <div class="cloud cloud-7"></div>
+      <div class="sparkle sparkle-1">✨</div>
+      <div class="sparkle sparkle-2">⭐</div>
+      <div class="sparkle sparkle-3">✨</div>
+      <div class="sparkle sparkle-4">🌟</div>
+      <div class="sparkle sparkle-5">⭐</div>
+      <div class="sparkle sparkle-6">✨</div>
+      <div class="sparkle sparkle-7">🌟</div>
+      <div class="sparkle sparkle-8">⭐</div>
+      <!-- 飘动的小花/叶子 -->
+      <div class="float-item float-1">🌸</div>
+      <div class="float-item float-2">🍃</div>
+      <div class="float-item float-3">🌼</div>
+      <div class="float-item float-4">🍃</div>
+    </div>
+
+    <!-- 角色场景层 -->
+    <div class="hero-scene">
+      <!-- 全屏浮动动画元素 -->
+      <div class="hero-extra-elements">
+        <span class="float-item">⭐</span>
+        <span class="float-item">🌸</span>
+        <span class="float-item">🎈</span>
+        <span class="float-item">🌟</span>
+        <span class="float-item">✨</span>
+        <span class="float-item">💫</span>
+        <span class="float-item">🦋</span>
+        <span class="float-item">🍀</span>
+      </div>
+
+
+
+      <!-- 乐器（左上角标题旁） -->
+      <div class="music-horn" id="musicInstrument">
+        <div class="horn-btn" id="playBtn" title="点击播放音乐">🎺</div>
+        <button class="next-btn" id="nextBtn" title="下一首">⏭</button>
+        <div class="instrument-notes" id="instrumentNotes"></div>
+        <div class="music-song-name" id="songName"></div>
+      </div>
+      <!-- 任意门 -->
+      <div class="door-area">
+        <div class="anywhere-door" id="anywhereDooor">
+          <div class="door-frame">
+            <div class="door-panel" id="doorPanel">
+              <div class="door-knob"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 竹蜻蜓飞行 -->
+      <div class="flying-copter">🚁</div>
+    </div>
+
+    <!-- 草地前景层 -->
+    <div class="hero-ground">
+      <div class="grass-hill"></div>
+      <div class="grass-hill grass-hill-2"></div>
+    </div>
+
+    <!-- 飞行的小哆啦A梦（SVG绘制） -->
+    <div class="flying-doraemon">
+      <svg viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg">
+        <!-- 竹蜻蜓 -->
+        <g class="copter-spin">
+          <rect x="90" y="18" width="20" height="6" rx="3" fill="#ffb300"/>
+          <ellipse cx="60" cy="16" rx="38" ry="7" fill="#43a047" opacity=".85"/>
+          <ellipse cx="140" cy="16" rx="38" ry="7" fill="#43a047" opacity=".85"/>
+        </g>
+        <!-- 头 -->
+        <ellipse cx="100" cy="90" rx="68" ry="62" fill="#00a0e9"/>
+        <!-- 白脸 -->
+        <ellipse cx="100" cy="100" rx="52" ry="50" fill="#fff"/>
+        <!-- 眼睛 -->
+        <ellipse cx="85" cy="78" rx="14" ry="16" fill="#fff" stroke="#333" stroke-width="2"/>
+        <ellipse cx="115" cy="78" rx="14" ry="16" fill="#fff" stroke="#333" stroke-width="2"/>
+        <circle cx="91" cy="80" r="5" fill="#333"/>
+        <circle cx="109" cy="80" r="5" fill="#333"/>
+        <circle cx="93" cy="78" r="2" fill="#fff"/>
+        <circle cx="111" cy="78" r="2" fill="#fff"/>
+        <!-- 鼻子 -->
+        <circle cx="100" cy="96" r="8" fill="#e60012"/>
+        <circle cx="97" cy="93" r="2.5" fill="#fff" opacity=".6"/>
+        <!-- 鼻子下的线 -->
+        <line x1="100" y1="104" x2="100" y2="122" stroke="#333" stroke-width="2"/>
+        <!-- 嘴巴 -->
+        <path d="M 70 115 Q 100 145 130 115" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round"/>
+        <!-- 胡须 -->
+        <line x1="30" y1="95" x2="65" y2="100" stroke="#333" stroke-width="1.8"/>
+        <line x1="30" y1="108" x2="65" y2="108" stroke="#333" stroke-width="1.8"/>
+        <line x1="30" y1="121" x2="65" y2="116" stroke="#333" stroke-width="1.8"/>
+        <line x1="170" y1="95" x2="135" y2="100" stroke="#333" stroke-width="1.8"/>
+        <line x1="170" y1="108" x2="135" y2="108" stroke="#333" stroke-width="1.8"/>
+        <line x1="170" y1="121" x2="135" y2="116" stroke="#333" stroke-width="1.8"/>
+        <!-- 身体 -->
+        <ellipse cx="100" cy="178" rx="52" ry="48" fill="#00a0e9"/>
+        <!-- 肚皮 -->
+        <ellipse cx="100" cy="180" rx="38" ry="36" fill="#fff"/>
+        <!-- 口袋 -->
+        <path d="M 72 175 Q 72 205 100 205 Q 128 205 128 175" fill="#fff" stroke="#333" stroke-width="1.5"/>
+        <line x1="72" y1="175" x2="128" y2="175" stroke="#333" stroke-width="1.5"/>
+        <!-- 铃铛 -->
+        <circle cx="100" cy="148" r="8" fill="#ffd600" stroke="#333" stroke-width="1.5"/>
+        <line x1="96" y1="148" x2="104" y2="148" stroke="#333" stroke-width="1"/>
+        <circle cx="100" cy="151" r="2" fill="#333"/>
+        <!-- 项圈 -->
+        <rect x="62" y="138" width="76" height="10" rx="5" fill="#e60012"/>
+        <!-- 左手（张开飞行姿态） -->
+        <ellipse cx="38" cy="160" rx="14" ry="14" fill="#fff" stroke="#333" stroke-width="1.5"/>
+        <path d="M 52 160 Q 48 170 50 178" fill="none" stroke="#00a0e9" stroke-width="12" stroke-linecap="round"/>
+        <!-- 右手（张开飞行姿态） -->
+        <ellipse cx="162" cy="160" rx="14" ry="14" fill="#fff" stroke="#333" stroke-width="1.5"/>
+        <path d="M 148 160 Q 152 170 150 178" fill="none" stroke="#00a0e9" stroke-width="12" stroke-linecap="round"/>
+        <!-- 脚 -->
+        <ellipse cx="82" cy="225" rx="18" ry="10" fill="#fff" stroke="#333" stroke-width="1.5"/>
+        <ellipse cx="118" cy="225" rx="18" ry="10" fill="#fff" stroke="#333" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <!-- 文字层 -->
+    <div class="hero-text">
+      <h1>欢迎来到哆啦A梦的世界！</h1>
+      <p>来自22世纪的猫型机器人，带你探索无限可能 ✨</p>
+      <a href="#story" class="btn hero-btn">开始探索</a>
+    </div>
+  </section>
+
+  <div class="content-wrap">
+  <!-- 故事简介 -->
+  <section id="story" class="story">
+    <h2 class="section-title">📖 故事简介</h2>
+    <div class="story-scroll">
+      <div class="story-item">
+        <span class="story-icon">🌟</span>
+        <h3>起源</h3>
+        <p>2112年9月3日，猫型机器人哆啦A梦在松芝工厂诞生。因为一次意外，他失去了耳朵，从黄色变成了蓝色。22世纪的野比世修为了改变曾祖父大雄的悲惨命运，将哆啦A梦送回了20世纪。</p>
+      </div>
+      <div class="story-item">
+        <span class="story-icon">🏠</span>
+        <h3>日常生活</h3>
+        <p>哆啦A梦住在大雄家，每当大雄遇到困难，就会从四次元口袋中掏出各种神奇道具来帮忙。然而道具的使用往往因为大雄的贪心或误用而引发一连串搞笑又温馨的故事。</p>
+      </div>
+      <div class="story-item">
+        <span class="story-icon">💫</span>
+        <h3>核心主题</h3>
+        <p>友情、勇气、成长与梦想。虽然有了神奇道具，但故事始终告诉我们：真正的力量来自内心。大雄在一次次冒险中逐渐学会勇敢面对困难，珍惜身边的朋友。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 角色介绍 -->
+  <section id="characters" class="characters">
+    <h2 class="section-title">🌟 角色介绍</h2>
+    <div class="card-grid">
+      <div class="card card-doraemon">
+        <div class="card-emoji"><img class="card-avatar" src="https://i.postimg.cc/67B75Z4t/image.png" alt="哆啦A梦"></div>
+        <h3>哆啦A梦</h3>
+        <p>来自22世纪的猫型机器人，拥有四次元口袋，最爱铜锣烧。</p>
+        <span class="tag">猫型机器人</span>
+      </div>
+      <div class="card card-nobita">
+        <div class="card-emoji"><img class="card-avatar" src="https://i.postimg.cc/gYz7xQk0/sheng-cheng-ka-tong-duo-la-A-meng-tu-pian.png" alt="野比大雄"></div>
+        <h3>野比大雄</h3>
+        <p>善良但有点懒惰的小学生，哆啦A梦最好的朋友。</p>
+        <span class="tag">主人公</span>
+      </div>
+      <div class="card card-shizuka">
+        <div class="card-emoji"><img class="card-avatar" src="https://i.postimg.cc/ppHmTcdg/image.png" alt="源静香"></div>
+        <h3>源静香</h3>
+        <p>温柔善良的女孩，大雄的好朋友，爱好弹钢琴和洗澡。</p>
+        <span class="tag">女主角</span>
+      </div>
+      <div class="card card-gian">
+        <div class="card-emoji"><img class="card-avatar" src="https://i.postimg.cc/xXqnTLKV/image.png" alt="胖虎"></div>
+        <h3>刚田武（胖虎）</h3>
+        <p>力气最大的孩子王，虽然霸道但内心善良，热爱唱歌。</p>
+        <span class="tag">孩子王</span>
+      </div>
+      <div class="card card-suneo">
+        <div class="card-emoji"><img class="card-avatar" src="https://i.postimg.cc/R3382Rw1/image.png" alt="骨川小夫"></div>
+        <h3>骨川小夫</h3>
+        <p>家境富裕爱炫耀，胖虎的好搭档，擅长拍马屁。</p>
+        <span class="tag">富家子弟</span>
+      </div>
+      <div class="card card-dorami">
+        <div class="card-emoji"><img class="card-avatar" src="https://i.postimg.cc/4KBdFXbg/image.png" alt="哆啦美"></div>
+        <h3>哆啦美</h3>
+        <p>哆啦A梦的妹妹，性能比哥哥更优秀，最爱菠萝面包。</p>
+        <span class="tag">妹妹机器人</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 秘密道具大全 -->
+  <section id="gadgets-full" class="gadgets-full">
+    <h2 class="section-title">🎒 秘密道具大全</h2>
+    <div class="gadgets-toolbar">
+      <input type="text" id="gadgetSearch" class="gadget-search" placeholder="🔍 搜索道具名称...">
+      <div class="gadget-filters">
+        <button class="filter-btn active" data-cat="all">全部</button>
+        <button class="filter-btn" data-cat="transport">交通出行</button>
+        <button class="filter-btn" data-cat="time">时间空间</button>
+        <button class="filter-btn" data-cat="transform">变身变化</button>
+        <button class="filter-btn" data-cat="life">生活便利</button>
+        <button class="filter-btn" data-cat="special">特殊能力</button>
+      </div>
+    </div>
+    <div class="gadget-count">共 <span id="gadgetCount">0</span> 件道具</div>
+    <div id="gadgetGrid" class="gadget-grid"></div>
+    <div id="gadgetEmpty" class="gadget-empty" style="display:none;">😢 没有找到匹配的道具，换个关键词试试？</div>
+  </section>
+
+  <!-- 经典剧场版 / 剧集推荐 -->
+  <section id="movies" class="movies">
+    <h2 class="section-title">🎬 经典剧场版 & 高分剧集</h2>
+
+    <div class="movies-tabs">
+      <button class="tab-btn active" data-tab="theatrical">📽️ 历年剧场版</button>
+      <button class="tab-btn" data-tab="episodes">⭐ 高分必看集数</button>
+    </div>
+
+    <div id="tab-theatrical" class="tab-content active">
+      <div class="movie-grid">
+        <div class="movie-card">
+          <div class="movie-poster poster-dino">🦕</div>
+          <div class="movie-info">
+            <div class="movie-year">1980</div>
+            <h4>大雄的恐龙</h4>
+            <p>大雄捡到恐龙蛋孵化出小恐龙皮助，为送它回白垩纪展开冒险。系列首部剧场版，奠定了友情与冒险的基调。</p>
+            <span class="movie-rating">⭐ 经典之作</span>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster poster-space">🌌</div>
+          <div class="movie-info">
+            <div class="movie-year">1981</div>
+            <h4>大雄的宇宙开拓史</h4>
+            <p>大雄房间的榻榻米连接到遥远的柯亚柯亚星，与少年罗布鲁一起对抗采矿公司。</p>
+            <span class="movie-rating">⭐ 太空冒险</span>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster poster-sea">🧜</div>
+          <div class="movie-info">
+            <div class="movie-year">1983</div>
+            <h4>大雄的海底鬼岩城</h4>
+            <p>暑假海底露营之旅，发现沉没的亚特兰蒂斯文明遗迹，面对自动防御系统的威胁。</p>
+            <span class="movie-rating">⭐ 海底探险</span>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster poster-magic">🧙</div>
+          <div class="movie-info">
+            <div class="movie-year">1984</div>
+            <h4>大雄的魔界大冒险</h4>
+            <p>用如果电话亭创造了魔法世界，却要面对魔界大魔王的入侵。</p>
+            <span class="movie-rating">⭐ 魔法世界</span>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster poster-wind">🌬️</div>
+          <div class="movie-info">
+            <div class="movie-year">2003</div>
+            <h4>大雄与风之使者</h4>
+            <p>大雄遇到风之子小风，一起前往风之村对抗暴风族。充满环保主题的温馨冒险。</p>
+            <span class="movie-rating">⭐ 自然之力</span>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster poster-steel">🤖</div>
+          <div class="movie-info">
+            <div class="movie-year">2011</div>
+            <h4>新·大雄与铁人兵团</h4>
+            <p>大雄在北极发现神秘机器人零件，组装出巨大铁人兵团。经典重制，感动升级。</p>
+            <span class="movie-rating">⭐ 催泪神作</span>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster poster-stand">💛</div>
+          <div class="movie-info">
+            <div class="movie-year">2014</div>
+            <h4>STAND BY ME 哆啦A梦</h4>
+            <p>首部3DCG剧场版，从哆啦A梦来到大雄身边到离开的完整故事。全球票房超83亿日元。</p>
+            <span class="movie-rating">⭐ 必看神作</span>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster poster-moon">🌙</div>
+          <div class="movie-info">
+            <div class="movie-year">2019</div>
+            <h4>大雄的月球探险记</h4>
+            <p>大雄坚信月球背面有兔子，用道具创造了月球王国，却卷入宇宙级阴谋。辻村深月编剧。</p>
+            <span class="movie-rating">⭐ 高分佳作</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-episodes" class="tab-content">
+      <div class="episode-list">
+        <div class="episode-card">
+          <div class="ep-number">❶</div>
+          <div class="ep-info">
+            <h4>大雄的结婚前夜</h4>
+            <p>大雄用时光机去看自己结婚前一晚的故事。静香爸爸的那段话让无数人泪目："大雄是个会为别人的幸福而高兴、为别人的不幸而难过的人。"</p>
+            <span class="ep-tag">💧 催泪</span>
+          </div>
+        </div>
+        <div class="episode-card">
+          <div class="ep-number">❷</div>
+          <div class="ep-info">
+            <h4>再见，哆啦A梦</h4>
+            <p>哆啦A梦必须回到未来。大雄为了让哆啦A梦放心离开，独自面对胖虎的挑战，被打倒无数次却始终站起来。</p>
+            <span class="ep-tag">💧 催泪</span>
+          </div>
+        </div>
+        <div class="episode-card">
+          <div class="ep-number">❸</div>
+          <div class="ep-info">
+            <h4>哆啦A梦回来了</h4>
+            <p>"再见"的续篇。大雄用谎话800发现哆啦A梦回来了——"太好了，你说的是谎话！"经典中的经典。</p>
+            <span class="ep-tag">💧 催泪</span>
+          </div>
+        </div>
+        <div class="episode-card">
+          <div class="ep-number">❹</div>
+          <div class="ep-info">
+            <h4>奶奶的回忆</h4>
+            <p>大雄用时光机回到过去见已故的奶奶。奶奶说："我想看看大雄长大后的新娘子。"温暖而感伤的亲情故事。</p>
+            <span class="ep-tag">💧 催泪</span>
+          </div>
+        </div>
+        <div class="episode-card">
+          <div class="ep-number">❺</div>
+          <div class="ep-info">
+            <h4>45年后的我</h4>
+            <p>大雄遇到45年后的自己，未来的大雄告诉他："我最幸福的时光，就是和哆啦A梦在一起的日子。"</p>
+            <span class="ep-tag">⭐ 感动</span>
+          </div>
+        </div>
+        <div class="episode-card">
+          <div class="ep-number">❻</div>
+          <div class="ep-info">
+            <h4>大雄的0分答卷</h4>
+            <p>大雄想藏起0分试卷，却意外发现妈妈一直保存着他所有的试卷。搞笑与温情并存的经典日常回。</p>
+            <span class="ep-tag">😂 搞笑</span>
+          </div>
+        </div>
+        <div class="episode-card">
+          <div class="ep-number">❼</div>
+          <div class="ep-info">
+            <h4>雪山上的浪漫</h4>
+            <p>大雄在暴风雪中被神秘女孩救下，长大后用时光机寻找恩人。一个跨越时空的浪漫故事。</p>
+            <span class="ep-tag">💕 浪漫</span>
+          </div>
+        </div>
+        <div class="episode-card">
+          <div class="ep-number">❽</div>
+          <div class="ep-info">
+            <h4>胖虎的温柔</h4>
+            <p>胖虎为了给生病的妹妹技子买生日礼物，在暴风雨中奔跑。展现了胖虎铁汉柔情的一面。</p>
+            <span class="ep-tag">⭐ 感动</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动好玩板块 -->
+  <section id="interactive" class="interactive">
+    <h2 class="section-title">🎮 互动好玩板块</h2>
+
+    <!-- 哆啦A梦小测试 -->
+    <div class="quiz-section">
+      <h3 class="sub-title">🧪 哆啦A梦小测试</h3>
+      <div class="quiz-dual">
+        <div class="quiz-card">
+          <div class="quiz-card-title">🌟 你最像哪个角色？</div>
+          <div id="charQuizContent" class="quiz-questions"></div>
+          <div id="charQuizResult" class="quiz-result" style="display:none;"></div>
+        </div>
+        <div class="quiz-card">
+          <div class="quiz-card-title">🎒 你最适合哪件道具？</div>
+          <div id="gadgetQuizContent" class="quiz-questions"></div>
+          <div id="gadgetQuizResult" class="quiz-result" style="display:none;"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 留言板 / 祝福墙 -->
+    <div class="guestbook-section">
+      <h3 class="sub-title">💌 留言板 · 祝福墙</h3>
+      <p class="guestbook-desc">分享你和哆啦A梦的童年回忆吧！留言保存在本地浏览器中 🌟</p>
+      <div class="guestbook-form">
+        <input type="text" id="gbName" class="gb-input" placeholder="你的昵称" maxlength="20">
+        <textarea id="gbMsg" class="gb-textarea" placeholder="写下你的留言或童年回忆..." maxlength="200" rows="3"></textarea>
+        <div class="gb-form-footer">
+          <div class="gb-emoji-pick">
+            <span class="emoji-btn" data-e="🔔">🔔</span>
+            <span class="emoji-btn" data-e="💙">💙</span>
+            <span class="emoji-btn" data-e="⭐">⭐</span>
+            <span class="emoji-btn" data-e="🌸">🌸</span>
+            <span class="emoji-btn" data-e="🎉">🎉</span>
+            <span class="emoji-btn" data-e="😭">😭</span>
+          </div>
+          <button class="btn gb-submit" id="gbSubmit">发送留言</button>
+        </div>
+      </div>
+      <div class="gb-wall" id="gbWall"></div>
+    </div>
+  </section>
+  </div>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <p>🔔 哆啦A梦の世界 — 用想象力创造无限可能</p>
+    <p class="footer-sub">© 2026 Doraemon Fan Site | 纯粹致敬，非官方网站</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

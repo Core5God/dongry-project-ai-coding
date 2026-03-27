@@ -1,0 +1,27 @@
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+coverage/
+.cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+target/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.local
+
+# DevGenie 生成物
+AGENTS.md
+.dockerignore
+docker/docker-compose.e2e.yml
+docker/Dockerfile.test-app
+docker/Dockerfile.chrome-sandbox
+docker/nginx.conf.template
+docker/README.md
